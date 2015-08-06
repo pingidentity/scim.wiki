@@ -15,7 +15,7 @@ The UnboundID SCIM SDK may be used to interact with various types of SCIM-enable
     </dependency>
 
 ### Documentation
-The zip packages contain an HTML Getting Started Guide and full javadoc for the SCIM SDK. There is also good tutorial on the wiki page.
+The zip packages contain an HTML Getting Started Guide and full javadoc for the SCIM SDK. There is also good tutorial on the [Getting Started page](https://github.com/UnboundID/scim/wiki/Home).
 
 ### Licenses
 The SCIM SDK is provided under three different licenses. You may choose which one you will receive the code under. The full texts for these licenses are included in the SCIM SDK distribution.
