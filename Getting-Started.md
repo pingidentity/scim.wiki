@@ -11,7 +11,7 @@ The SCIM Reference Implementation and SDK can be downloaded from https://www.unb
     <dependency>
       <groupId>com.unboundid.product.scim</groupId>
       <artifactId>scim-sdk</artifactId>
-      <version>1.8.2</version>
+      <version>1.8.9</version>
     </dependency>
 
 
@@ -282,7 +282,7 @@ If you need to provide your own implementations of any of the ResourceMapper, Tr
     <dependency>
       <groupId>com.unboundid.product.scim</groupId>
       <artifactId>scim-ldap</artifactId>
-      <version>1.8.2</version>
+      <version>1.8.9</version>
     </dependency>
 
 This library is already present in the SCIM Reference Implementation server (under the /lib directory). Simply extend the class for which you need custom logic, compile it into a jar, and drop it into the /lib directory with the other jars. Then, edit the resources.xml file to reference your class. For example:
