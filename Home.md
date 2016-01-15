@@ -2,8 +2,8 @@ The UnboundID SCIM SDK may be used to interact with various types of SCIM-enable
 
 ### Downloads
 
-* SCIM SDK 1.8.9 ([zip](https://www.unboundid.com/downloads/scim-sdk-1.8.9.zip))
-* SCIM Reference Implementation 1.8.9 ([zip](https://www.unboundid.com/downloads/scim-ri-1.8.9.zip))
+* SCIM SDK 1.8.9 ([zip](https://github.com/UnboundID/scim/releases/download/scim-1.8.9/scim-sdk-1.8.9.zip))
+* SCIM Reference Implementation 1.8.9 ([zip](https://github.com/UnboundID/scim/releases/download/scim-1.8.9/scim-ri-1.8.9.zip))
 
 ### Maven Coordinates
 
